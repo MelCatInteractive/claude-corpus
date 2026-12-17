@@ -1,0 +1,4 @@
+fastembed==0.8.1
+huggingface_hub<2
+numpy>=2,<3
+rich>=14,<16
