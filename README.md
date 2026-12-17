@@ -1,3 +1,5 @@
+<img width="2400" height="800" alt="gold-slab--github-readme-banner-2400x800" src="https://github.com/user-attachments/assets/527ca5f0-e106-4fea-a531-999524f2dce0" />
+
 # Claude Corpus
 
 Claude Corpus is a local, searchable archive of your Claude Code conversations across projects. Search by meaning or exact words, then use a result's ID to read the surrounding exchange.
