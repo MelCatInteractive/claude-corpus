@@ -1,6 +1,6 @@
 ---
 name: claude-chat-recall
-description: Search archived Claude Code conversations when the user asks to recall a past discussion, find an earlier decision, or update their local chat archive.
+description: "Searches every past Claude Code chat the user has had, in every project, kept for good in their Claude corpus even after Claude Code deletes the logs: by meaning, by exact words, or by session title and date, and reads any moment in context with what came before and after. Use when the user refers to an earlier chat or to something said, decided, built or tried in a past session (\"remember when\", \"what did we decide about\", \"find the chat where\", \"what did I say about\"), asks what Claude told them before, or when how a past session handled something would help the task at hand."
 ---
 
 Use the interpreter at `CORPUS_PYTHON` and scripts in `CORPUS_ROOT/tools`. Quote both absolute paths. In PowerShell, prefix the quoted executable with &.
